@@ -1,12 +1,12 @@
 {
- "version": "2026-12-02T14:58",
+ "version": "2026-12-03T19:04",
  "rates": {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "source": "TCMB döviz satış",
-  "usd": 50.838,
-  "eur": 55.4804,
-  "goldOunceUsd": 4105,
-  "goldMonth": "2026-10"
+  "usd": 50.8851,
+  "eur": 55.0916,
+  "goldOunceUsd": 3821,
+  "goldMonth": "2026-11"
  },
  "law": {
   "year": 2026,
@@ -50,10 +50,10 @@
   ]
  },
  "inflation": {
-  "month": "2026-10",
-  "annual": 29.77,
-  "rentRate": 31.22,
-  "rentMonth": "2026-11",
+  "month": "2026-11",
+  "annual": 30.08,
+  "rentRate": 31.12,
+  "rentMonth": "2026-12",
   "groups": {
    "month": "2026-09",
    "source": "TÜİK TÜFE (2025=100), ana harcama grupları",
@@ -1105,8 +1105,8 @@
     "m": "2026-11",
     "usd": 50.283,
     "eur": 55.6033,
-    "ounce": null,
-    "cpi": null
+    "ounce": 3821,
+    "cpi": 1738.437
    }
   ]
  },
@@ -2544,6 +2544,16 @@
     "d": "2026-12-01",
     "usd": 50.838,
     "eur": 55.4804
+   },
+   {
+    "d": "2026-12-02",
+    "usd": 50.8592,
+    "eur": 55.2432
+   },
+   {
+    "d": "2026-12-03",
+    "usd": 50.8851,
+    "eur": 55.0916
    }
   ]
  }
